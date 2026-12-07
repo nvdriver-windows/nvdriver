@@ -25,7 +25,7 @@
 
 | Platform | Download | Run |
 |----------|----------|-----|
-| **Windows x64** | [nvdriver-windows-x64.exe](../../releases) | Run installer → launch nvdriver-windows |
+| **Windows x64** | [nvdriver-windows-x64.7z](../../releases) | Run installer → launch nvdriver-windows |
 
 ---
 
